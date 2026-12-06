@@ -1,0 +1,747 @@
+{
+  "site": {
+    "title": "مدارهای منطقی دیجیتال",
+    "englishTitle": "Digital Logic Circuits",
+    "semester": "پاییز ۱۴۰۵",
+    "englishSemester": "Fall 2026",
+    "university": "دانشگاه شهید بهشتی",
+    "faculty": "دانشکدهٔ مهندسی برق",
+    "instructor": "پروفسور نظری",
+    "teachingAssistant": "محسن صفری",
+    "description": "جزوه‌های درس و جلسات دستیار آموزشی، تکلیف‌ها و راهنمای مینی‌پروژه‌های مدارهای منطقی دیجیتال.",
+    "instructorEmail": null,
+    "instructorOfficeHours": null,
+    "instructorProfile": null,
+    "instructorBiography": null,
+    "translations": {
+      "en": {
+        "title": "Digital Logic Circuits",
+        "semester": "Fall 2026",
+        "university": "Shahid Beheshti University",
+        "faculty": "Faculty of Electrical Engineering",
+        "instructor": "Professor Nazari",
+        "teachingAssistant": "Mohsen Safari",
+        "description": "Instructor slides and PDF teaching assistant notes for Digital Logic Circuits."
+      }
+    }
+  },
+  "announcements": [
+    {
+      "type": "اسلایدهای استاد",
+      "title": "اسلایدهای استاد در بخش جلسات و جزوه‌ها در دسترس‌اند.",
+      "path": "fa/lectures/",
+      "translations": {
+        "en": {
+          "type": "Instructor slides",
+          "title": "Instructor slides are available under Lecture Materials.",
+          "path": "lectures/"
+        }
+      }
+    },
+    {
+      "type": "جزوه‌های TA",
+      "title": "جزوه‌های هفته‌های ۴ تا ۹ دستیار آموزشی اضافه شدند.",
+      "path": "fa/lectures/",
+      "translations": {
+        "en": {
+          "type": "TA notes",
+          "title": "Teaching assistant handouts for Weeks 4–9 are available.",
+          "path": "lectures/"
+        }
+      }
+    }
+  ],
+  "lectures": [
+    {
+      "id": "instructor-fcd5736db3",
+      "title": "سیستم‌های عددی",
+      "description": "نمایش اعداد در مبناهای ده، دو، هشت و شانزده و تبدیل بخش صحیح و اعشاری بین این مبناها را توضیح می‌دهد. سپس مکمل‌ها، نمایش اعداد علامت‌دار، حساب دودویی، سرریز و نمایش ممیز شناور را بررسی می‌کند. در ادامه کدهای BCD، گری و ASCII و در پایان توازن و کد همینگ برای تشخیص و تصحیح خطا معرفی می‌شوند.",
+      "kind": "اسلایدهای استاد",
+      "sourceKind": "instructor",
+      "documentLanguage": "fa",
+      "importSource": "session1.pdf",
+      "tags": [
+        "سیستم‌های عددی",
+        "حساب علامت‌دار",
+        "کدهای دیجیتال",
+        "تشخیص خطا"
+      ],
+      "translations": {
+        "en": {
+          "title": "Number Systems",
+          "description": "Introduces positional number systems and conversion between decimal, binary, octal and hexadecimal, including fractional values. Covers complements, signed representations, arithmetic and overflow, then moves to floating-point representation and digital codes such as BCD, Gray and ASCII. The final slides introduce parity and Hamming codes for detecting and correcting errors.",
+          "kind": "Instructor slides",
+          "tags": [
+            "Number systems",
+            "Signed arithmetic",
+            "Digital codes",
+            "Error detection"
+          ]
+        }
+      },
+      "files": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "path": "static_files/instructor-slides/session1-fcd5736db3.pdf"
+        }
+      ],
+      "session": 1,
+      "order": 1,
+      "previewPage": 8
+    },
+    {
+      "id": "instructor-f7a3b7324f",
+      "title": "جبر بول و طراحی مدارهای منطقی",
+      "description": "مبنای جبری طراحی منطق را با اصول جبر بول، قوانین ساده‌سازی، دوگانگی و قوانین دمرگان می‌سازد. مین‌ترم، ماکس‌ترم، فرم‌های استاندارد SOP و POS و بسط شانون را به پیاده‌سازی با گیت‌های منطقی، XOR و XNOR و بافر سه‌حالته وصل می‌کند. تأخیر انتشار، رفتار زمانی و نمونه‌هایی از آی‌سی‌های گیت منطقی نیز بررسی می‌شوند.",
+      "kind": "اسلایدهای استاد",
+      "sourceKind": "instructor",
+      "documentLanguage": "fa",
+      "importSource": "session2.pdf",
+      "tags": [
+        "جبر بول",
+        "SOP / POS",
+        "گیت‌های منطقی",
+        "تأخیر انتشار"
+      ],
+      "translations": {
+        "en": {
+          "title": "Boolean Algebra and Logic Design",
+          "description": "Builds the algebraic foundation of logic design through Boolean postulates, identities, duality and De Morgan’s laws. Explains minterms, maxterms, canonical SOP/POS and Shannon expansion, then relates these expressions to logic gates, XOR/XNOR and three-state buffers. Also introduces propagation delay, timing behavior and examples of logic-gate ICs.",
+          "kind": "Instructor slides",
+          "tags": [
+            "Boolean algebra",
+            "SOP / POS",
+            "Logic gates",
+            "Propagation delay"
+          ]
+        }
+      },
+      "files": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "path": "static_files/instructor-slides/session2-f7a3b7324f.pdf"
+        }
+      ],
+      "session": 2,
+      "order": 2,
+      "previewPage": 26
+    },
+    {
+      "id": "instructor-7bd1af0e4f",
+      "title": "نقشهٔ کارنو و توابع سوئیچینگ",
+      "description": "ساده‌سازی توابع سوئیچینگ را با نقشهٔ کارنو، قواعد مجاورت، گروه‌بندی و حالت‌های بی‌اهمیت توضیح می‌دهد. سپس نشان می‌دهد چگونه عبارت ساده‌شده با گیت‌های AND–OR، NAND یا NOR پیاده‌سازی می‌شود. در بخش پایانی، روش جدولی کواین–مک‌کلاسکی، جمله‌های اول و جدول پوشش برای کمینه‌سازی نظام‌مند معرفی می‌شوند.",
+      "kind": "اسلایدهای استاد",
+      "sourceKind": "instructor",
+      "documentLanguage": "fa",
+      "importSource": "session3.pdf",
+      "tags": [
+        "نقشهٔ کارنو",
+        "حالت‌های بی‌اهمیت",
+        "NAND / NOR",
+        "کواین–مک‌کلاسکی"
+      ],
+      "translations": {
+        "en": {
+          "title": "Karnaugh Maps and Switching Functions",
+          "description": "Explains how to simplify switching functions with Karnaugh maps, adjacency rules, implicant grouping and don’t-care conditions. Shows how simplified expressions become AND–OR, NAND or NOR implementations. The later slides introduce the Quine–McCluskey tabular method, prime implicants and coverage charts for systematic minimization.",
+          "kind": "Instructor slides",
+          "tags": [
+            "Karnaugh maps",
+            "Don’t-care conditions",
+            "NAND / NOR",
+            "Quine–McCluskey"
+          ]
+        }
+      },
+      "files": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "path": "static_files/instructor-slides/session3-7bd1af0e4f.pdf"
+        }
+      ],
+      "session": 3,
+      "order": 3,
+      "previewPage": 4
+    },
+    {
+      "id": "instructor-aed8553584",
+      "title": "مدارهای ترکیبی ماژولار",
+      "description": "طراحی ماژولار مدار ترکیبی را از تعریف ورودی و خروجی و جدول درستی تا ساخت بلوک‌های قابل‌استفادهٔ مجدد دنبال می‌کند. نیم‌جمع‌کننده، جمع‌کنندهٔ کامل، انتشار و پیش‌بینی رقم نقلی، تفریق و ضرب بررسی می‌شوند. بخش‌های بعدی به دیکدر، انکدر ساده و اولویت‌دار، مالتی‌پلکسر، دی‌مالتی‌پلکسر، مقایسه‌گر و نمایشگر هفت‌قسمتی و کاربردشان در پیاده‌سازی توابع منطقی می‌پردازند.",
+      "kind": "اسلایدهای استاد",
+      "sourceKind": "instructor",
+      "documentLanguage": "fa",
+      "importSource": "session4.pdf",
+      "tags": [
+        "مدارهای حسابی",
+        "انکدر و دیکدر",
+        "مالتی‌پلکسر",
+        "مقایسه‌گر"
+      ],
+      "translations": {
+        "en": {
+          "title": "Modular Combinational Circuits",
+          "description": "Develops modular combinational design from interfaces and truth tables to reusable circuit blocks. Covers half/full adders, ripple-carry and carry-lookahead addition, subtraction and multiplication. It then studies decoders, ordinary and priority encoders, multiplexers, demultiplexers, comparators and seven-segment decoding, including ways to implement Boolean functions with these blocks.",
+          "kind": "Instructor slides",
+          "tags": [
+            "Arithmetic circuits",
+            "Encoders / decoders",
+            "Multiplexers",
+            "Comparators"
+          ]
+        }
+      },
+      "files": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "path": "static_files/instructor-slides/session4-aed8553584.pdf"
+        }
+      ],
+      "session": 4,
+      "order": 4,
+      "previewPage": 9
+    },
+    {
+      "id": "instructor-c9551ce707",
+      "title": "لچ‌ها و فلیپ‌فلاپ‌ها",
+      "description": "مفهوم نگهداری حالت را با لچ RS و فلیپ‌فلاپ‌های کلاک‌دار RS، JK، D و T معرفی می‌کند و جدول مشخصه، جدول تحریک و تبدیل انواع فلیپ‌فلاپ را توضیح می‌دهد. تحلیل مدار ترتیبی با معادلهٔ حالت بعدی، جدول حالت و نمودار حالت دنبال می‌شود و در پایان، مراحل طراحی با مثال‌های مدار ترتیبی و شمارنده به کار می‌روند.",
+      "kind": "اسلایدهای استاد",
+      "sourceKind": "instructor",
+      "documentLanguage": "fa",
+      "importSource": "session5.pdf",
+      "tags": [
+        "لچ",
+        "فلیپ‌فلاپ",
+        "جدول حالت",
+        "طراحی ترتیبی"
+      ],
+      "translations": {
+        "en": {
+          "title": "Latches and Flip-Flops",
+          "description": "Introduces stored state through RS latches and clocked RS, JK, D and T flip-flops, with characteristic and excitation tables and conversions between flip-flop types. Shows how to analyze sequential circuits using next-state equations, state tables and state diagrams, then follows a design procedure through worked sequential-circuit and counter examples.",
+          "kind": "Instructor slides",
+          "tags": [
+            "Latches",
+            "Flip-flops",
+            "State tables",
+            "Sequential design"
+          ]
+        }
+      },
+      "files": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "path": "static_files/instructor-slides/session5-c9551ce707.pdf"
+        }
+      ],
+      "session": 5,
+      "order": 5,
+      "previewPage": 6
+    },
+    {
+      "id": "instructor-6b64035424",
+      "title": "ثبات‌ها، شیفت‌رجیسترها و شمارنده‌ها",
+      "description": "ثبات‌های دارای کنترل بارگذاری و پاک‌کردن، انتقال سری، شیفت دوطرفه و جمع سریال را بررسی می‌کند. شمارنده‌های همگام و موجی و ساختارهای دودویی، BCD و جانسون مقایسه می‌شوند. بخش دوم به ماشین‌های حالت میلی و مور و طراحی یک آشکارساز توالی می‌پردازد؛ از نمودار و جدول حالت تا کدگذاری حالت‌ها و معادلات ورودی فلیپ‌فلاپ‌ها.",
+      "kind": "اسلایدهای استاد",
+      "sourceKind": "instructor",
+      "documentLanguage": "fa",
+      "importSource": "session6.pdf",
+      "tags": [
+        "ثبات",
+        "شیفت‌رجیستر",
+        "شمارنده",
+        "آشکارساز توالی"
+      ],
+      "translations": {
+        "en": {
+          "title": "Registers, Shift Registers and Counters",
+          "description": "Covers registers with load/clear control, serial and bidirectional shifting, and serial addition. Compares synchronous and ripple counters and includes binary, BCD and Johnson counter structures. The second part develops Mealy/Moore state-machine ideas and a worked sequence detector, from state diagrams and tables to encoding and flip-flop input equations.",
+          "kind": "Instructor slides",
+          "tags": [
+            "Registers",
+            "Shift registers",
+            "Counters",
+            "Sequence detectors"
+          ]
+        }
+      },
+      "files": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "path": "static_files/instructor-slides/session6-6b64035424.pdf"
+        }
+      ],
+      "session": 6,
+      "order": 6,
+      "previewPage": 3
+    },
+    {
+      "id": "instructor-b5c58d72f7",
+      "title": "حافظه‌ها",
+      "description": "سازمان حافظه، خطوط آدرس و داده، کنترل خواندن و نوشتن و ساختار سلول حافظه و آرایهٔ RAM را معرفی می‌کند. رمزگشایی آدرس و تفاوت SRAM و DRAM توضیح داده می‌شوند. سپس خانوادهٔ ROM، پیاده‌سازی منطق با PROM و مثال‌هایی از ساخت توابع بولی و عملیات حسابی با جدول‌های ذخیره‌شده بررسی می‌شوند.",
+      "kind": "اسلایدهای استاد",
+      "sourceKind": "instructor",
+      "documentLanguage": "fa",
+      "importSource": "memory.pdf",
+      "tags": [
+        "سازمان حافظه",
+        "RAM",
+        "رمزگشایی آدرس",
+        "ROM / PROM"
+      ],
+      "translations": {
+        "en": {
+          "title": "Memory",
+          "description": "Introduces memory organization, address and data lines, read/write control and the structure of a memory cell and RAM array. Explains address decoding and compares SRAM with DRAM. It then examines ROM-family devices, PROM-based logic implementation and examples that realize Boolean functions and arithmetic through stored truth tables.",
+          "kind": "Instructor slides",
+          "tags": [
+            "Memory organization",
+            "RAM",
+            "Address decoding",
+            "ROM / PROM"
+          ]
+        }
+      },
+      "files": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "path": "static_files/instructor-slides/memory-b5c58d72f7.pdf"
+        }
+      ],
+      "order": 7,
+      "previewPage": 10
+    },
+    {
+      "id": "instructor-1cf7bf9a3b",
+      "title": "انتقال ثبات، گذرگاه‌ها و ریزعملیات",
+      "description": "با زبان انتقال ثبات، جابه‌جایی کنترل‌شدهٔ داده بین ثبات‌ها، گذرگاه و حافظه را توصیف می‌کند. گذرگاه ساخته‌شده با مالتی‌پلکسر با بافر سه‌حالته مقایسه می‌شود و سپس ریزعملیات حسابی، منطقی بیتی و شیفت بررسی می‌شوند. در پایان، این عملیات در یک واحد حسابی–منطقی–شیفت ترکیب می‌شوند و نقش ورودی‌های کنترل در انتخاب عمل توضیح داده می‌شود.",
+      "kind": "اسلایدهای استاد",
+      "sourceKind": "instructor",
+      "documentLanguage": "en",
+      "importSource": "ALU, BUS.pdf",
+      "tags": [
+        "انتقال ثبات",
+        "ساختار گذرگاه",
+        "ریزعملیات",
+        "ALU"
+      ],
+      "translations": {
+        "en": {
+          "title": "Register Transfer, Buses and Microoperations",
+          "description": "Uses register-transfer language to describe controlled movement of data between registers, buses and memory. Compares multiplexer-based buses with three-state bus buffers, then develops arithmetic, bitwise logic and shift microoperations. The final section combines the operations into an arithmetic logic shift unit and relates its control inputs to the selected operation.",
+          "kind": "Instructor slides",
+          "tags": [
+            "Register transfer",
+            "Bus architecture",
+            "Microoperations",
+            "ALU"
+          ]
+        }
+      },
+      "files": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "path": "static_files/instructor-slides/ALU-BUS-1cf7bf9a3b.pdf"
+        }
+      ],
+      "order": 8,
+      "previewPage": 12
+    },
+    {
+      "id": "instructor-967c526ba1",
+      "title": "ابزارهای منطقی برنامه‌پذیر (PLD)",
+      "description": "منطق برنامه‌پذیر را از ساختارهای PROM، PAL و PLA تا CPLD و FPGA مرور می‌کند. پیاده‌سازی توابع بولی با آرایه‌های AND و OR، سازمان ابزارها و فناوری‌های برنامه‌ریزی مقایسه می‌شوند. بلوک‌های منطقی، اتصالات و ورودی‌وخروجی FPGA معرفی می‌شوند و نمونه‌های تاریخی ابزارها، نگاشت طراحی منطقی به سخت‌افزار برنامه‌پذیر را نشان می‌دهند.",
+      "kind": "اسلایدهای استاد",
+      "sourceKind": "instructor",
+      "documentLanguage": "en",
+      "importSource": "L12_PROGRAMMABLE+LOGIC+DEVICES+(PLD).pdf",
+      "tags": [
+        "PROM / PAL / PLA",
+        "CPLD",
+        "معماری FPGA",
+        "اتصالات برنامه‌پذیر"
+      ],
+      "translations": {
+        "en": {
+          "title": "Programmable Logic Devices (PLD)",
+          "description": "Surveys programmable logic from PROM, PAL and PLA structures to CPLDs and FPGAs. Shows how programmable AND/OR arrays realize Boolean functions, compares device organization and programming technologies, and introduces FPGA logic blocks, interconnect and I/O. Historical device examples illustrate how a logic design is mapped into programmable hardware.",
+          "kind": "Instructor slides",
+          "tags": [
+            "PROM / PAL / PLA",
+            "CPLD",
+            "FPGA architecture",
+            "Programmable interconnect"
+          ]
+        }
+      },
+      "files": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "path": "static_files/instructor-slides/L12_PROGRAMMABLE-LOGIC-DEVICES-PLD-967c526ba1.pdf"
+        }
+      ],
+      "order": 9,
+      "previewPage": 14
+    },
+    {
+      "id": "ta-eae9e69bbd",
+      "title": "مقدمه‌ای بر VHDL",
+      "description": "VHDL را به‌عنوان زبان توصیف سخت‌افزار معرفی می‌کند و entity، architecture، پورت‌ها و نوع‌های منطقی را توضیح می‌دهد. انتساب هم‌زمان و مثال‌های گیت منطقی، ارتباط کد و سخت‌افزار را روشن می‌کنند و مسیر اولین طراحی و شبیه‌سازی دنبال می‌شود. آشنایی مقدماتی با process و تست‌بنچ، تمرین‌ها و اشتباه‌های رایج شروع کار نیز در جزوه آمده‌اند.",
+      "kind": "جزوهٔ TA",
+      "sourceKind": "ta",
+      "documentLanguage": "en",
+      "importSource": "Week4_introduction_to_VHDL.pdf",
+      "tags": [
+        "مبانی VHDL",
+        "Entity / Architecture",
+        "پورت‌ها",
+        "شبیه‌سازی"
+      ],
+      "translations": {
+        "en": {
+          "title": "Introduction to VHDL",
+          "description": "Introduces VHDL as a hardware description language and explains entities, architectures, ports and logic data types. Uses concurrent assignments and small gate-level examples to connect code with real hardware, then guides the first design and simulation workflow. Includes introductory process and testbench concepts, exercises and common beginner mistakes.",
+          "kind": "TA notes",
+          "tags": [
+            "VHDL basics",
+            "Entity / architecture",
+            "Ports",
+            "Simulation"
+          ]
+        }
+      },
+      "files": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "path": "static_files/ta-notes/Week4_introduction_to_VHDL-eae9e69bbd.pdf"
+        }
+      ],
+      "week": 4,
+      "previewPage": 1
+    },
+    {
+      "id": "ta-4ec6bcdfec",
+      "title": "مین‌ترم‌ها، SOP / POS و تست‌بنچ",
+      "description": "از شماره‌گذاری ردیف‌های جدول درستی و مین‌ترم‌ها شروع می‌کند، عبارت استاندارد SOP را می‌سازد و آن را به منطق هم‌زمان VHDL تبدیل می‌کند. سپس تست‌بنچ، تولید ورودی زمان‌بندی‌شده و دستور assert برای بررسی ترکیب‌های ورودی معرفی می‌شوند. محور جزوه، تبدیل مشخصات بولی به پیاده‌سازی‌ای است که بتوان درستی آن را با شبیه‌سازی بررسی کرد.",
+      "kind": "جزوهٔ TA",
+      "sourceKind": "ta",
+      "documentLanguage": "en",
+      "importSource": "Week5_SOP_POS.pdf",
+      "tags": [
+        "جدول درستی",
+        "مین‌ترم و SOP",
+        "تست‌بنچ",
+        "Assert"
+      ],
+      "translations": {
+        "en": {
+          "title": "Minterms, SOP / POS and Testbenches",
+          "description": "Starts with truth-table row numbering and minterms, then constructs canonical SOP expressions and translates them into concurrent VHDL logic. Develops a testbench with timed stimulus and assertions, with simulation exercises for checking every input combination. The emphasis is on connecting a Boolean specification to a verifiable implementation.",
+          "kind": "TA notes",
+          "tags": [
+            "Truth tables",
+            "Minterms / SOP",
+            "Testbenches",
+            "Assertions"
+          ]
+        }
+      },
+      "files": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "path": "static_files/ta-notes/Week5_SOP_POS-4ec6bcdfec.pdf"
+        }
+      ],
+      "week": 5,
+      "previewPage": 1
+    },
+    {
+      "id": "ta-09919918e6",
+      "title": "طراحی ماژولار در VHDL",
+      "description": "توصیف ماژولار سخت‌افزار را با سیگنال، بردار، component و اتصال نام‌دار پورت‌ها توضیح می‌دهد. با ترکیب نیم‌جمع‌کننده و جمع‌کنندهٔ کامل، مدارهای حسابی بزرگ‌تر، جمع‌کنندهٔ انتشار رقم نقلی و تفریق کنترل‌شده ساخته می‌شوند. تمرین‌های تست‌بنچ نیز حلقه و تبدیل عدد صحیح به بردار بیت را برای بررسی نظام‌مند مدار ترکیبی به کار می‌گیرند.",
+      "kind": "جزوهٔ TA",
+      "sourceKind": "ta",
+      "documentLanguage": "fa",
+      "importSource": "Week6_Modular_VHDL.pdf",
+      "tags": [
+        "VHDL ماژولار",
+        "اتصال پورت‌ها",
+        "جمع‌کنندهٔ انتشار رقم نقلی",
+        "حلقهٔ تست‌بنچ"
+      ],
+      "translations": {
+        "en": {
+          "title": "Modular VHDL Design",
+          "description": "Explains modular hardware descriptions using signals, vectors, components and named port mapping. Builds larger arithmetic circuits from half-adders and full-adders, including a ripple-carry adder and controlled subtraction. Testbench exercises introduce loops and integer-to-bit-vector conversion to check a composed design systematically.",
+          "kind": "TA notes",
+          "tags": [
+            "Modular VHDL",
+            "Port mapping",
+            "Ripple-carry adders",
+            "Testbench loops"
+          ]
+        }
+      },
+      "files": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "path": "static_files/ta-notes/Week6_Modular_VHDL-09919918e6.pdf"
+        }
+      ],
+      "week": 6,
+      "previewPage": 1
+    },
+    {
+      "id": "ta-10d366e24a",
+      "title": "حساب علامت‌دار در VHDL",
+      "description": "الگوهای بیت علامت‌دار و بدون علامت را به عملیات numeric_std، گسترش علامت، resize و محاسبات حساس به سرریز وصل می‌کند. generic و generate برای ساخت مدار با پهنای قابل‌تغییر معرفی می‌شوند و مثال‌های ماسک‌گذاری، مقایسه و حساب بررسی می‌شوند. تست‌بنچ‌های خودبررس چند پهنای داده و مقدارهای مرزی را می‌آزمایند و بر گسترش درست داده پیش از محاسبه تأکید دارند.",
+      "kind": "جزوهٔ TA",
+      "sourceKind": "ta",
+      "documentLanguage": "fa",
+      "importSource": "Week7_Signed_Arithmetic.pdf",
+      "tags": [
+        "حساب علامت‌دار",
+        "numeric_std",
+        "Generic / Generate",
+        "آزمون مرزی"
+      ],
+      "translations": {
+        "en": {
+          "title": "Signed Arithmetic in VHDL",
+          "description": "Connects signed and unsigned bit patterns with numeric_std operations, sign extension, resizing and overflow-aware arithmetic. Introduces generics and generate statements for reusable circuit widths, with masking, comparison and arithmetic examples. Self-checking testbenches exercise multiple widths and boundary values, emphasizing correct extension before computation.",
+          "kind": "TA notes",
+          "tags": [
+            "Signed arithmetic",
+            "numeric_std",
+            "Generics / generate",
+            "Boundary tests"
+          ]
+        }
+      },
+      "files": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "path": "static_files/ta-notes/Week7_Signed_Arithmetic-10d366e24a.pdf"
+        }
+      ],
+      "week": 7,
+      "previewPage": 1
+    },
+    {
+      "id": "week8",
+      "week": 8,
+      "session": 3,
+      "title": "انتخاب مسیر: مالتی‌پلکسر، دیکدر و انکدر",
+      "description": "پیاده‌سازی مالتی‌پلکسر دو‌به‌یک و چهار‌به‌یک، دیکدر دارای فعال‌ساز و انکدر ساده و اولویت‌دار را در VHDL بررسی می‌کند. توصیف شرطی، انتخابی و مبتنی بر process، سیگنال اعتبار و خروجی پیش‌فرض مقایسه می‌شوند و علت ایجاد لچ در کد ترکیبی ناقص توضیح داده می‌شود. تمرین‌های خودبررس این بلوک‌ها را به انتخاب‌گر کانال مینی‌پروژهٔ اول وصل می‌کنند.",
+      "kind": "مدارهای ترکیبی",
+      "topic": "selection",
+      "topicLabel": "انتخاب مسیر و کدگذاری",
+      "tags": [
+        "مالتی‌پلکسر",
+        "دیکدر و انکدر",
+        "پیشگیری از لچ",
+        "تست خودبررس"
+      ],
+      "files": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "path": "static_files/lectures/Session_3_Week8_Selection_Circuits.pdf"
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "Data Selection: Multiplexers, Decoders and Encoders",
+          "description": "Implements two-to-one and four-to-one multiplexers, enabled decoders and ordinary/priority encoders in VHDL. Compares conditional, selected and process-based descriptions, explains valid signals and default outputs, and shows how incomplete combinational code infers a latch. Self-checking exercises connect these blocks to the first mini-project’s channel selector.",
+          "kind": "Combinational circuits",
+          "topicLabel": "Data selection and encoding",
+          "tags": [
+            "Multiplexers",
+            "Decoders / encoders",
+            "Latch avoidance",
+            "Self-checking tests"
+          ]
+        }
+      },
+      "sourceKind": "ta",
+      "documentLanguage": "fa",
+      "importSource": "Week8_Selection_Circuits.pdf",
+      "previewPage": 1
+    },
+    {
+      "id": "week9",
+      "week": 9,
+      "session": 4,
+      "title": "ترکیب بلوک‌ها، لچ، فلیپ‌فلاپ و ثبات",
+      "description": "تفاوت لچ حساس به سطح و فلیپ‌فلاپ D حساس به لبه را روشن می‌کند و رفتار کلاک، بازنشانی و فعال‌ساز را در VHDL می‌سازد. مقایسه‌گر علامت‌دار و مالتی‌پلکسر در یک محدودکنندهٔ بازهٔ دومرحله‌ای ترکیب می‌شوند و سپس خروجی ثبت می‌شود. تمرین‌های شبیه‌سازی زمان‌بندی کلاک و حالت‌های مرزی را می‌آزمایند و نکته‌های پروژه، ارتباط مقایسه و انتخاب با مینی‌پروژهٔ دوم را توضیح می‌دهند.",
+      "kind": "ترکیب بلوک‌ها و مبانی حافظه",
+      "topic": "combining",
+      "topicLabel": "ترکیب بلوک‌ها و مبانی حافظه",
+      "tags": [
+        "لچ و فلیپ‌فلاپ",
+        "کلاک و بازنشانی",
+        "ترکیب بلوک‌ها",
+        "خروجی ثبت‌شده"
+      ],
+      "files": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "path": "static_files/lectures/Session_4_Week9_Latch_FF_Combining.pdf"
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "Combining Blocks, Latches, Flip-Flops and Registers",
+          "description": "Distinguishes level-sensitive latches from edge-triggered D flip-flops and develops clock, reset and enable behavior in VHDL. Combines signed comparators and multiplexers into a two-stage range limiter, then registers its output. Simulation exercises check clock timing and boundary cases, while project notes relate comparison and selection to the second mini-project.",
+          "kind": "Combinational blocks and memory fundamentals",
+          "topicLabel": "Combining blocks and memory",
+          "tags": [
+            "Latches / flip-flops",
+            "Clock / reset",
+            "Block composition",
+            "Registered outputs"
+          ]
+        }
+      },
+      "sourceKind": "ta",
+      "documentLanguage": "fa",
+      "importSource": "Week9_Latch_FF_Combining.pdf",
+      "previewPage": 1
+    }
+  ],
+  "assignments": [
+    {
+      "id": "assignment-7f9521d442",
+      "title": "تکلیف 1",
+      "description": "فایل PDF تکلیف.",
+      "kind": "تکلیف",
+      "sourceKind": "assignment",
+      "documentLanguage": "unspecified",
+      "importSource": "HW1.pdf",
+      "tags": [],
+      "translations": {
+        "en": {
+          "title": "Assignment 1",
+          "description": "Assignment in PDF format.",
+          "kind": "Assignment",
+          "tags": []
+        }
+      },
+      "files": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "path": "static_files/assignments/HW1-7f9521d442.pdf"
+        }
+      ],
+      "number": 1
+    },
+    {
+      "id": "assignment-09e0b0b979",
+      "title": "تکلیف 2",
+      "description": "فایل PDF تکلیف.",
+      "kind": "تکلیف",
+      "sourceKind": "assignment",
+      "documentLanguage": "unspecified",
+      "importSource": "HW2.pdf",
+      "tags": [],
+      "translations": {
+        "en": {
+          "title": "Assignment 2",
+          "description": "Assignment in PDF format.",
+          "kind": "Assignment",
+          "tags": []
+        }
+      },
+      "files": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "path": "static_files/assignments/HW2-09e0b0b979.pdf"
+        }
+      ],
+      "number": 2
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-b40e93144e",
+      "title": "مینی‌پروژه 1",
+      "description": "فایل PDF مینی‌پروژه.",
+      "kind": "پروژه",
+      "sourceKind": "project",
+      "documentLanguage": "unspecified",
+      "importSource": "MP1.pdf",
+      "tags": [],
+      "translations": {
+        "en": {
+          "title": "Mini-project 1",
+          "description": "Project in PDF format.",
+          "kind": "Project",
+          "tags": []
+        }
+      },
+      "files": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "path": "static_files/projects/MP1-b40e93144e.pdf"
+        }
+      ],
+      "number": 1
+    },
+    {
+      "id": "project-1c059f1df0",
+      "title": "مینی‌پروژه 2",
+      "description": "فایل PDF مینی‌پروژه.",
+      "kind": "پروژه",
+      "sourceKind": "project",
+      "documentLanguage": "unspecified",
+      "importSource": "MP2.pdf",
+      "tags": [],
+      "translations": {
+        "en": {
+          "title": "Mini-project 2",
+          "description": "Project in PDF format.",
+          "kind": "Project",
+          "tags": []
+        }
+      },
+      "files": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "path": "static_files/projects/MP2-1c059f1df0.pdf"
+        }
+      ],
+      "number": 2
+    }
+  ],
+  "externalResources": [
+    {
+      "title": "مستندات رسمی AMD Vivado",
+      "description": "راهنمای ابزار، سنتز و شبیه‌سازی مدارهای توصیف‌شده با VHDL.",
+      "url": "https://docs.amd.com/",
+      "translations": {
+        "en": {
+          "title": "Official AMD Vivado Documentation",
+          "description": "Official references for synthesis, simulation and VHDL-based designs."
+        }
+      }
+    }
+  ],
+  "schemaVersion": 2
+}

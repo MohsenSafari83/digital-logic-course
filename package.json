@@ -1,0 +1,21 @@
+{
+  "name": "digital-logic-course",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "English/Persian PDF-only course website for Digital Logic Circuits",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "dev": "node scripts/serve.mjs",
+    "serve": "node scripts/serve.mjs",
+    "notes:import": "node scripts/import-notes.mjs",
+    "notes:watch": "node scripts/import-notes.mjs --watch",
+    "test": "node --test scripts/notes.test.mjs",
+    "materials:import": "node scripts/import-materials.mjs",
+    "materials:watch": "node scripts/import-materials.mjs --watch"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

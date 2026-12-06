@@ -1,0 +1,97 @@
+[
+  {
+    "path": "static_files/assignments/HW1-7f9521d442.pdf",
+    "sha256": "1f2f065be2aff51187f511a458cdfbfaa01243a67906d7f9d5bb67b6201a2888",
+    "bytes": 247049
+  },
+  {
+    "path": "static_files/assignments/HW2-09e0b0b979.pdf",
+    "sha256": "e582ea9f571fb1fe2caaa76474797deabb55650165c03e2a6cc3697fffb5f8b0",
+    "bytes": 222112
+  },
+  {
+    "path": "static_files/instructor-slides/ALU-BUS-1cf7bf9a3b.pdf",
+    "sha256": "43928c9dc10eebeb3db4e7f5a37e168e7f31549b2f5ce60c5700de019bb68167",
+    "bytes": 1388030
+  },
+  {
+    "path": "static_files/instructor-slides/L12_PROGRAMMABLE-LOGIC-DEVICES-PLD-967c526ba1.pdf",
+    "sha256": "41a98155c41168d2b73e9b9062fd1e365ee3b708d0934e28c59aa62fd0c75b48",
+    "bytes": 1354545
+  },
+  {
+    "path": "static_files/instructor-slides/memory-b5c58d72f7.pdf",
+    "sha256": "7065e1f5c25c4f5519bf51095b8dfb2084380936c4f47f58ef3487a6e54bd472",
+    "bytes": 806530
+  },
+  {
+    "path": "static_files/instructor-slides/session1-fcd5736db3.pdf",
+    "sha256": "2ad1a95318ab73488f07223913cde924d1fd1ef259831969b943803b505988e9",
+    "bytes": 1668358
+  },
+  {
+    "path": "static_files/instructor-slides/session2-f7a3b7324f.pdf",
+    "sha256": "70f392212b9deb4088d3508b03916e2623d8cc302e424af791a7ff73bb445340",
+    "bytes": 1249280
+  },
+  {
+    "path": "static_files/instructor-slides/session3-7bd1af0e4f.pdf",
+    "sha256": "924326f3a78134a7a9a29111d8ee8c3769ee1a2d1ea3d2936ce702f0a64e50d5",
+    "bytes": 1931824
+  },
+  {
+    "path": "static_files/instructor-slides/session4-aed8553584.pdf",
+    "sha256": "680b5e1722417bc604287a54e0084ea415056650797dfdb30a1af4032d7a3f83",
+    "bytes": 1486857
+  },
+  {
+    "path": "static_files/instructor-slides/session5-c9551ce707.pdf",
+    "sha256": "037724a93e1787a896d3fa0436bcb1a3bc007ce3c47e08fc7f2a745f228f54cc",
+    "bytes": 1991992
+  },
+  {
+    "path": "static_files/instructor-slides/session6-6b64035424.pdf",
+    "sha256": "8fc21d3b2537e5c7fe9eea6a693c08a60b46332892691f93eb9e91e0a2d6a8c1",
+    "bytes": 2282346
+  },
+  {
+    "path": "static_files/lectures/Session_3_Week8_Selection_Circuits.pdf",
+    "sha256": "60e8a861ad2f9878065411252d64c7d4d3d7340977505076f703afd21a271b09",
+    "bytes": 181766
+  },
+  {
+    "path": "static_files/lectures/Session_4_Week9_Latch_FF_Combining.pdf",
+    "sha256": "a03c1a8c7ab58b6b3e66704e7144832a315d6290f087960028c73938b3c43215",
+    "bytes": 186279
+  },
+  {
+    "path": "static_files/projects/MP1-b40e93144e.pdf",
+    "sha256": "ee37532fd4ccd5781ea683b998fd3ce339762bd6f25e3d824ec09402cb2f3dff",
+    "bytes": 194559
+  },
+  {
+    "path": "static_files/projects/MP2-1c059f1df0.pdf",
+    "sha256": "99df1bbc86d4217b9f48e2d8630c58d5d629eaf6bd1da7cf9d930760a106eb5b",
+    "bytes": 188675
+  },
+  {
+    "path": "static_files/ta-notes/Week4_introduction_to_VHDL-eae9e69bbd.pdf",
+    "sha256": "7e9146e5b76ead232dd72340378334f90dd91ef827fcc16f4e6ec06c83781b81",
+    "bytes": 3718840
+  },
+  {
+    "path": "static_files/ta-notes/Week5_SOP_POS-4ec6bcdfec.pdf",
+    "sha256": "f11fd5c3d43ff3abe00368b9db95743c74ad4ee4708ba4ce136c6aac27c5e25a",
+    "bytes": 138649
+  },
+  {
+    "path": "static_files/ta-notes/Week6_Modular_VHDL-09919918e6.pdf",
+    "sha256": "65875d81cc544d0298b8db9820fa5c9414695a07f3211b8ec08628cd218df929",
+    "bytes": 195384
+  },
+  {
+    "path": "static_files/ta-notes/Week7_Signed_Arithmetic-10d366e24a.pdf",
+    "sha256": "077edf35d02c42e361ee0411580e31a94ae03127899f984db1e65963461c13f7",
+    "bytes": 197198
+  }
+]

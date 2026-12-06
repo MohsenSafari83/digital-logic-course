@@ -1,0 +1,61 @@
+{
+  "repository": "https://github.com/google/material-design-icons",
+  "commit": "10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7",
+  "assets": [
+    {
+      "name": "home",
+      "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/home/materialsymbolsoutlined/home_24px.svg",
+      "sha256": "41735f056fa43ed570585a294210f4c32dad1481bdf0a617b86b1007b2a8a913"
+    },
+    {
+      "name": "calendar_month",
+      "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/calendar_month/materialsymbolsoutlined/calendar_month_24px.svg",
+      "sha256": "bdc60a3e813b0db2928261ff7376870a7af445a0bd498bcb83f43a7e6ef26987"
+    },
+    {
+      "name": "library_books",
+      "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/library_books/materialsymbolsoutlined/library_books_24px.svg",
+      "sha256": "92312c702388612a72f6783f7161feee8ece404fc381aded6474fcdb882759f8"
+    },
+    {
+      "name": "assignment",
+      "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/assignment/materialsymbolsoutlined/assignment_24px.svg",
+      "sha256": "d8aef990c01d2af915d3bef32756fe0d0e66a880c55e05258844711a93be431c"
+    },
+    {
+      "name": "developer_board",
+      "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/developer_board/materialsymbolsoutlined/developer_board_24px.svg",
+      "sha256": "6248e2ccac1676e75cf648eafc8028c1427c8277b77ad7b5173aeee58ac2294f"
+    },
+    {
+      "name": "folder_open",
+      "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/folder_open/materialsymbolsoutlined/folder_open_24px.svg",
+      "sha256": "0bc856c7bb7bbd1b86b42b6a0c5d242d6759086c910f52e4a549139fb25d4f14"
+    },
+    {
+      "name": "menu",
+      "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/menu/materialsymbolsoutlined/menu_24px.svg",
+      "sha256": "30f1250c0ee5bfc0c4eaf6d4f2b4c25701b84c55af69929e93a5e751084f224d"
+    },
+    {
+      "name": "translate",
+      "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/translate/materialsymbolsoutlined/translate_24px.svg",
+      "sha256": "d565f616c3f4115c00f3742f07dc1379691374f7c07a23dd482728d0b6565e18"
+    },
+    {
+      "name": "school",
+      "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/school/materialsymbolsoutlined/school_24px.svg",
+      "sha256": "5ac340f354f0b88de29a55deafa47b47946243383a6b91fab25047061a63bda5"
+    },
+    {
+      "name": "memory",
+      "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/memory/materialsymbolsoutlined/memory_24px.svg",
+      "sha256": "f679f7c209e41a6cffa155f52624bfe86ffb2ec1b5afe6314252a83b94a4ad02"
+    },
+    {
+      "name": "code",
+      "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web/code/materialsymbolsoutlined/code_24px.svg",
+      "sha256": "c143cc75a602f8d003d3d1aea63e20a11a713af876f0926659f67af04f7cc026"
+    }
+  ]
+}

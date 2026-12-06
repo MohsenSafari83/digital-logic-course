@@ -1,0 +1,50 @@
+export const locales = ['en', 'fa'];
+export const strings = {
+  en: {
+    home:'Home',schedule:'Schedule',lectures:'Lecture Materials',assignments:'Assignments',projects:'Mini-projects',materials:'Resources',
+    skip:'Skip to main content',navigation:'Main navigation',menu:'Menu',archive:'Course archive',switchLabel:'Switch to Persian',switchText:'فارسی',
+    eyebrow:'Course website & teaching assistant sessions',intro:'Course slides and TA notes for Digital Logic Circuits. Find the available PDF handouts and follow the course materials here.',
+    instructor:'Instructor',semester:'Semester',updates:'Course updates',available:'Available materials',about:'About the course',
+    aboutText:'This course covers the representation of digital information and the analysis and design of logic circuits. Teaching assistant sessions connect these concepts to VHDL descriptions and simulation in Vivado.',
+    topics:['Combinational circuits','Data selection & encoding','Sequential circuit fundamentals','VHDL / Vivado'],
+    latest:'TA handouts',allLectures:'All materials',staff:'Instructor & teaching assistant',ta:'Teaching assistant',
+    staffPending:'Contact information and office hours will be added when provided.',taDescription:'PDF handouts from the TA sessions are available under Lecture Materials.',officeHours:'Office hours',
+    courseFiles:'Course materials',courseFilesText:'Browse instructor slides and TA handouts under Lecture Materials, and find PDF briefs under Assignments and Mini-projects.',
+    lecturesDescription:'Instructor slides and teaching assistant handouts. The interface language does not change the language of a PDF.',
+    instructorSlides:'Instructor slides',instructorPending:'Instructor slides will be added when provided.',taNotes:'Teaching assistant notes',taPending:'No TA notes have been added yet.',
+    search:'Search materials',searchPlaceholder:'Topic, title or week…',category:'Material type',allTypes:'All materials',instructorType:'Instructor material',taType:'TA notes',
+    summaryLabel:'Summary',topicLabel:'Topics',count:'materials',countSingular:'material',noResults:'No materials match your search.',clear:'Clear filters',week:'Week',session:'Session',taSession:'TA session',pdf:'View PDF',
+    documentLanguage:'PDF language',languages:{en:'English',fa:'Persian',unspecified:'Not specified'},
+    assignmentsDescription:'Current-term assignment sheets and submission information.',assignmentsPending:'Current-term assignments will be added when provided.',
+    projectsDescription:'Project descriptions and instructions for the current term.',projectsPending:'Mini-project PDFs will appear here as they are added.',
+    scheduleDescription:'The available handouts in teaching order.',scheduleNote:'This table lists available materials, not an official class timetable. Class dates and assignment deadlines will be added when provided.',
+    topic:'Topic',kind:'Material',handout:'Handout',files:'View material',
+    materialsDescription:'PDF course slides and TA handouts, collected in one place.',downloadArchive:'PDF handouts',downloadText:'Only PDF course materials are published here.',title:'Title',download:'Document',tools:'Tool documentation',
+    footer:'Course & TA Materials',mainLabel:'Course home',logo:'Shahid Beheshti University logo',emptySchedule:'The schedule will appear here as materials are added.',
+    notFound:'Page not found',notFoundText:'Check the address or use your browser to return to the course website.',back:'Go back'
+  },
+  fa: {
+    home:'خانه',schedule:'برنامهٔ جلسات',lectures:'جلسات و جزوه‌ها',assignments:'تکلیف‌ها',projects:'مینی‌پروژه‌ها',materials:'منابع',
+    skip:'رفتن به محتوای اصلی',navigation:'منوی اصلی',menu:'فهرست بخش‌ها',archive:'آرشیو درس',switchLabel:'تغییر زبان به انگلیسی',switchText:'English',
+    eyebrow:'صفحهٔ درس و جلسات دستیار آموزشی',intro:'اسلایدهای درس و جزوه‌های دستیار آموزشی مدارهای منطقی دیجیتال؛ فایل‌های PDF موجود و مطالب جلسات را از اینجا دنبال کنید.',
+    instructor:'مدرس درس',semester:'نیمسال تحصیلی',updates:'تازه‌های درس',available:'مطالب در دسترس',about:'دربارهٔ درس',
+    aboutText:'در این درس با اصول نمایش اطلاعات دیجیتال، تحلیل و طراحی مدارهای منطقی آشنا می‌شویم. در جلسات دستیار آموزشی، این مفاهیم را با توصیف مدار در VHDL و شبیه‌سازی در Vivado تمرین می‌کنیم.',
+    topics:['مدارهای ترکیبی','انتخاب مسیر و کدگذاری','مبانی مدارهای ترتیبی','VHDL / Vivado'],
+    latest:'جزوه‌های دستیار آموزشی',allLectures:'همهٔ جزوه‌ها',staff:'مدرس و دستیار آموزشی',ta:'دستیار آموزشی',
+    staffPending:'اطلاعات تماس و ساعت مراجعه پس از دریافت در این بخش قرار می‌گیرد.',taDescription:'فایل PDF جزوه‌های جلسات TA در بخش جلسات و جزوه‌ها قرار دارد.',officeHours:'ساعت مراجعه',
+    courseFiles:'مطالب درس',courseFilesText:'اسلایدهای استاد و جزوه‌های TA در بخش جلسات و جزوه‌ها قرار دارند. صورت تکلیف‌ها و پروژه‌ها را در بخش‌های مربوط ببینید.',
+    lecturesDescription:'اسلایدهای استاد و جزوه‌های دستیار آموزشی؛ تغییر زبان سایت، زبان خود فایل PDF را تغییر نمی‌دهد.',
+    instructorSlides:'اسلایدهای استاد',instructorPending:'اسلایدهای استاد پس از دریافت اضافه می‌شوند.',taNotes:'جزوه‌های دستیار آموزشی',taPending:'هنوز جزوه‌ای اضافه نشده است.',
+    search:'جست‌وجو در جزوه‌ها',searchPlaceholder:'موضوع، عنوان یا شمارهٔ هفته…',category:'نوع جزوه',allTypes:'همهٔ جزوه‌ها',instructorType:'جزوه‌های استاد',taType:'جزوه‌های TA',
+    summaryLabel:'خلاصه',topicLabel:'مباحث',count:'جزوه',noResults:'جزوه‌ای با این جست‌وجو پیدا نشد.',clear:'پاک کردن فیلترها',week:'هفته',session:'جلسه',taSession:'جلسهٔ TA',pdf:'مشاهدهٔ PDF',
+    documentLanguage:'زبان PDF',languages:{en:'انگلیسی',fa:'فارسی',unspecified:'مشخص نشده'},
+    assignmentsDescription:'صورت تکلیف‌ها و اطلاعات تحویل این ترم.',assignmentsPending:'تکلیف‌های این ترم پس از دریافت اضافه می‌شوند.',
+    projectsDescription:'شرح کار و راهنمای پروژه‌های این ترم.',projectsPending:'فایل‌های PDF مینی‌پروژه‌ها پس از اضافه شدن در این بخش نمایش داده می‌شوند.',
+    scheduleDescription:'ترتیب مطالعهٔ جزوه‌های موجود.',scheduleNote:'این جدول، ترتیب مطالب موجود را نشان می‌دهد و برنامهٔ رسمی کلاس نیست. زمان کلاس و مهلت تحویل تکلیف‌ها پس از دریافت اضافه می‌شوند.',
+    topic:'موضوع',kind:'نوع مطلب',handout:'جزوه',files:'فایل جلسه',
+    materialsDescription:'فایل‌های PDF اسلایدهای استاد و جزوه‌های دستیار آموزشی در یکجا.',downloadArchive:'آرشیو PDF جزوه‌ها',downloadText:'در این بخش فقط فایل PDF مطالب درس قرار می‌گیرد.',title:'عنوان',download:'فایل',tools:'راهنمای ابزارها',
+    footer:'مطالب درس و جلسات TA',mainLabel:'صفحهٔ اصلی درس',logo:'نشان دانشگاه شهید بهشتی',emptySchedule:'با اضافه شدن جزوه‌ها، ترتیب جلسات در این بخش نمایش داده می‌شود.',
+    notFound:'صفحه پیدا نشد',notFoundText:'نشانی را بررسی کنید یا با مرورگر به سایت درس برگردید.',back:'بازگشت'
+  }
+};
+export const localize = (record, locale) => ({...record,...record.translations?.[locale]});
